@@ -1,0 +1,12 @@
+Readings after cleaning: 701
+Days covered: 5
+Average temperature: 17.7 C
+Lowest temperature: 12.0 C
+Highest temperature: 24.0 C
+Average humidity: 56.3 %
+Day average (6AM to 6PM): 19.3 C
+Night average: 16.2 C
+Hottest hour on average: 14:00
+Coolest hour on average: 02:00
+Forecasr average for towmorrow: 18.0 C
+Backtest error (MAE): 1.97 C
